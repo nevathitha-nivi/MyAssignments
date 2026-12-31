@@ -7,7 +7,7 @@ test("To create and edit Lead in Salesforce", async({page})=>{
 
     //Launching salesforce URL - URL after login
     await page.goto("https://orgfarm-26650aca9d-dev-ed.develop.lightning.force.com/lightning/page/home");
-  /*  await page.getByRole("button", {name:"App Launcher"}).click();
+    await page.getByRole("button", {name:"App Launcher"}).click();
     await page.getByRole("button", {name:"View All Applications"}).click();
     //Create New Lead
     await page.locator("//p[text()='Manage your sales process with accounts, leads, opportunities, and more']/preceding-sibling::a//span/p").click();
@@ -41,7 +41,7 @@ test("To create and edit Lead in Salesforce", async({page})=>{
     await page.locator("//span[@part='formatted-rich-text']/p[text()='Individuals']").click();
     await page.locator("//a[@title='New']").click();
     await page.getByRole("textbox", { name: "Last Name" }).fill("Stark");
-    await page.getByRole("button", {name:"Save", exact:true}).click();*/
+    await page.getByRole("button", {name:"Save", exact:true}).click();
 
     //Search and Edit Individual
     await page.getByRole("button", {name:"App Launcher"}).click();
